@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\tugas_alpro\\Semester4\\Aurel Adestira Salsabila_Modul3_103082400041\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB022B03-CBD4-4E28-8643-E5F29124CB37}|Aurel Adestira Salsabila_Modul3_103082400041\\Aurel Adestira Salsabila_Modul3_103082400041.csproj|d:\\tugas_alpro\\semester4\\aurel adestira salsabila_modul3_103082400041\\aurel adestira salsabila_modul3_103082400041\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB022B03-CBD4-4E28-8643-E5F29124CB37}|Aurel Adestira Salsabila_Modul3_103082400041\\Aurel Adestira Salsabila_Modul3_103082400041.csproj|solutionrelative:aurel adestira salsabila_modul3_103082400041\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB022B03-CBD4-4E28-8643-E5F29124CB37}|Aurel Adestira Salsabila_Modul3_103082400041\\Aurel Adestira Salsabila_Modul3_103082400041.csproj|D:\\tugas_alpro\\Semester4\\Aurel Adestira Salsabila_Modul3_103082400041\\aurel adestira salsabila_modul3_103082400041\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EB022B03-CBD4-4E28-8643-E5F29124CB37}|Aurel Adestira Salsabila_Modul3_103082400041\\Aurel Adestira Salsabila_Modul3_103082400041.csproj|solutionrelative:aurel adestira salsabila_modul3_103082400041\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\tugas_alpro\\Semester4\\Aurel Adestira Salsabila_Modul3_103082400041\\Aurel Adestira Salsabila_Modul3_103082400041\\Form1.cs",
+              "RelativeDocumentMoniker": "Aurel Adestira Salsabila_Modul3_103082400041\\Form1.cs",
+              "ToolTip": "D:\\tugas_alpro\\Semester4\\Aurel Adestira Salsabila_Modul3_103082400041\\Aurel Adestira Salsabila_Modul3_103082400041\\Form1.cs",
+              "RelativeToolTip": "Aurel Adestira Salsabila_Modul3_103082400041\\Form1.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T07:32:21.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\tugas_alpro\\Semester4\\Aurel Adestira Salsabila_Modul3_103082400041\\Aurel Adestira Salsabila_Modul3_103082400041\\Form1.cs",
+              "RelativeDocumentMoniker": "Aurel Adestira Salsabila_Modul3_103082400041\\Form1.cs",
+              "ToolTip": "D:\\tugas_alpro\\Semester4\\Aurel Adestira Salsabila_Modul3_103082400041\\Aurel Adestira Salsabila_Modul3_103082400041\\Form1.cs [Design]",
+              "RelativeToolTip": "Aurel Adestira Salsabila_Modul3_103082400041\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T07:10:41.712Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
